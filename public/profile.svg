@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="50%" stop-color="#0A0F1E" />
+      <stop offset="100%" stop-color="#030712" />
+    </linearGradient>
+
+    <linearGradient id="cyberGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" />
+      <stop offset="50%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+
+    <linearGradient id="skinGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2B18E" />
+      <stop offset="100%" stop-color="#C58F6B" />
+    </linearGradient>
+
+    <linearGradient id="hoodieGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+
+    <linearGradient id="hairGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E2024" />
+      <stop offset="100%" stop-color="#0F1115" />
+    </linearGradient>
+
+    <!-- Filter for subtle shadow -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Circular Background with subtle tech circuit border -->
+  <circle cx="200" cy="200" r="190" fill="url(#bgGrad)" stroke="url(#cyberGlow)" stroke-width="4" />
+  <circle cx="200" cy="200" r="175" fill="none" stroke="#1E293B" stroke-width="1.5" stroke-dasharray="8 6" />
+
+  <!-- Background Tech Grid Rays -->
+  <g opacity="0.15" stroke="#00F0FF" stroke-width="1">
+    <line x1="200" y1="20" x2="200" y2="380" />
+    <line x1="20" y1="200" x2="380" y2="200" />
+    <circle cx="200" cy="200" r="120" fill="none" />
+    <circle cx="200" cy="200" r="70" fill="none" />
+  </g>
+
+  <!-- Glowing neon accent circles in background -->
+  <circle cx="90" cy="110" r="3" fill="#00F0FF" opacity="0.8" />
+  <circle cx="310" cy="120" r="3" fill="#8B5CF6" opacity="0.8" />
+  <circle cx="320" cy="280" r="4" fill="#3B82F6" opacity="0.6" />
+  <circle cx="80" cy="270" r="4" fill="#00F0FF" opacity="0.6" />
+
+  <!-- Torso & Modern Tech Hoodie -->
+  <path d="M100 375 C100 295, 140 270, 200 270 C260 270, 300 295, 300 375 Z" fill="url(#hoodieGrad)" stroke="#334155" stroke-width="2" />
+  <!-- Hoodie Zipper / Collar -->
+  <path d="M175 270 L200 320 L225 270" fill="#0B0F19" stroke="#00F0FF" stroke-width="1.5" />
+  <line x1="200" y1="320" x2="200" y2="375" stroke="#475569" stroke-width="2" stroke-dasharray="4 2" />
+
+  <!-- Neck -->
+  <rect x="182" y="220" width="36" height="60" rx="10" fill="#C58F6B" />
+
+  <!-- Head / Face -->
+  <path d="M150 170 C150 240, 250 240, 250 170 C250 115, 150 115, 150 170 Z" fill="url(#skinGrad)" />
+
+  <!-- Ears -->
+  <circle cx="147" cy="175" r="11" fill="#C58F6B" />
+  <circle cx="253" cy="175" r="11" fill="#C58F6B" />
+
+  <!-- Eyes & Eyebrows -->
+  <path d="M168 152 Q178 147 188 152" stroke="#1E2024" stroke-width="3" stroke-linecap="round" fill="none" />
+  <path d="M212 152 Q222 147 232 152" stroke="#1E2024" stroke-width="3" stroke-linecap="round" fill="none" />
+  <ellipse cx="178" cy="164" rx="4.5" ry="5.5" fill="#1E2024" />
+  <ellipse cx="222" cy="164" rx="4.5" ry="5.5" fill="#1E2024" />
+  <!-- Eye highlights -->
+  <circle cx="176" cy="162" r="1.5" fill="#FFFFFF" />
+  <circle cx="220" cy="162" r="1.5" fill="#FFFFFF" />
+
+  <!-- Modern Tech Glasses -->
+  <rect x="160" y="153" width="35" height="23" rx="5" fill="none" stroke="#00F0FF" stroke-width="2" opacity="0.9" />
+  <rect x="205" y="153" width="35" height="23" rx="5" fill="none" stroke="#00F0FF" stroke-width="2" opacity="0.9" />
+  <line x1="195" y1="162" x2="205" y2="162" stroke="#00F0FF" stroke-width="2" />
+  <line x1="147" y1="162" x2="160" y2="162" stroke="#00F0FF" stroke-width="1.5" />
+  <line x1="240" y1="162" x2="253" y2="162" stroke="#00F0FF" stroke-width="1.5" />
+
+  <!-- Nose & Confident Smile -->
+  <path d="M198 172 Q200 183 203 183" stroke="#B87B55" stroke-width="2" stroke-linecap="round" fill="none" />
+  <path d="M187 198 Q200 208 213 198" stroke="#1E2024" stroke-width="2.5" stroke-linecap="round" fill="none" />
+
+  <!-- Modern Hair -->
+  <path d="M145 155 C142 120, 160 90, 200 88 C240 88, 258 120, 255 155 C250 135, 238 125, 225 125 C205 125, 195 133, 175 130 C155 128, 148 140, 145 155 Z" fill="url(#hairGrad)" />
+
+  <!-- Tech Floating Floating Badges -->
+  <g transform="translate(45, 80)">
+    <rect width="68" height="26" rx="13" fill="#0F172A" stroke="#00F0FF" stroke-width="1.5" opacity="0.9" />
+    <text x="34" y="17" fill="#00F0FF" font-family="'Inter', sans-serif" font-size="11" font-weight="bold" text-anchor="middle">PYTHON</text>
+  </g>
+
+  <g transform="translate(290, 195)">
+    <rect width="72" height="26" rx="13" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.5" opacity="0.9" />
+    <text x="36" y="17" fill="#8B5CF6" font-family="'Inter', sans-serif" font-size="11" font-weight="bold" text-anchor="middle">FASTAPI</text>
+  </g>
+
+  <g transform="translate(48, 290)">
+    <rect width="64" height="26" rx="13" fill="#0F172A" stroke="#3B82F6" stroke-width="1.5" opacity="0.9" />
+    <text x="32" y="17" fill="#3B82F6" font-family="'Inter', sans-serif" font-size="11" font-weight="bold" text-anchor="middle">MLOPS</text>
+  </g>
+</svg>
